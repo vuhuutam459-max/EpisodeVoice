@@ -5,7 +5,11 @@
 
 Write a scene, assign a voice to each character, and export time-aligned WAVs for your editor. Use system voices for a quick rehearsal, then replace the dialogue with recorded takes or render with your local Qwen3-TTS or Fish Audio setup.
 
-## First scene in under a minute
+## A note from EpisodeVoice
+
+How would Grace reply if Jack whispered instead of shouting? When I try a different take, I want to hear the whole conversation. With the WAV workflow, I can swap one recording, rebuild the scene and listen back. Each character gets a separate track that starts at the same point in the edit.
+
+## Render your first scene
 
 With Python and Tk installed, run **Start.cmd** or **python studio.py** from the extracted folder. Run **Install.cmd** once to add WAV drag and drop in a local virtual environment. This downloads tkinterdnd2 from PyPI. The file picker works without it. No model weights are downloaded.
 
@@ -15,10 +19,10 @@ With Python and Tk installed, run **Start.cmd** or **python studio.py** from the
 
 ~~~text
 # 1
-Operator: State your position.
-Pilot [urgent]: I can see the lighthouse!
+Grace: Jack, can you see the lighthouse?
+Jack [urgent]: Wait! There's a light on the rocks.
 # 2
-Operator [soft]: Welcome home.
+Grace [soft]: That's me. I'm waving.
 ~~~
 
 For Qwen or Fish, select the corresponding backend, verify the detected model directory and Python executable, and drop a single-speaker WAV on the reference field for each role. Type the exact spoken words. The mood menu edits the current script line. The WAV backend expects take_0001.wav, take_0002.wav and so on in script order. See [Fish setup](FISH.md) and [MetaHuman export](METAHUMAN.md). Branch choices and MetaHuman export are CLI features.
@@ -67,7 +71,7 @@ Python 3.10+. On Windows with Windows PowerShell and SAPI desktop voices, run:
 
     python episode.py sample.json demo
 
-The sample uses Irina and Zira. Replace the voice names with installed SAPI voices on your system. To list them in Windows PowerShell:
+This bilingual sample uses the Windows voice IDs Irina and Zira. Replace the voice names with installed SAPI voices on your system. To list them in Windows PowerShell:
 
     (New-Object -ComObject SAPI.SpVoice).GetVoices() | ForEach-Object { $_.GetDescription() }
 
@@ -89,9 +93,5 @@ A UTF-8 JSON array in playback order. Each entry needs a unique nonnegative inte
 Keep scene rows contiguous for editing. Scene WAVs include trailing pauses at cuts. The timeline uses zero-based start_sample and exclusive end_sample, excluding pauses. Build in memory for short episodes. No music, phoneme alignment or automatic loudness balancing is included.
 
     python -m unittest -v
-
-## Для русскоязычных пользователей
-
-Укажите в сценарии роли, реплики и паузы. Для черновой озвучки в Windows задайте имена установленных голосов. Для монтажа готовых реплик укажите каталог WAV через --takes. Варианты ответа выбираются параметром --pick. Если выбор не указан, программа остановится. Тексты и аудио остаются на компьютере.
 
 Before sharing recordings, confirm permission to use the voices, source material and outputs of your chosen speech engine.

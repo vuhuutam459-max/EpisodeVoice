@@ -1,0 +1,23 @@
+{
+  "qwen": {
+    "model_dir": "../models/Qwen3-TTS-12Hz-1.7B-Base"
+  },
+  "fish": {
+    "comfy_root": "../ComfyUI",
+    "pin_experts": false
+  },
+  "voices": {
+    "Radio": {
+      "reference": "voices/radio.wav",
+      "transcript": "Замените на точную расшифровку первого образца.",
+      "language": "Russian",
+      "seed": 4582
+    },
+    "Pilot": {
+      "reference": "voices/pilot.wav",
+      "transcript": "Замените на точную расшифровку второго образца.",
+      "language": "Russian",
+      "seed": 245
+    }
+  }
+}

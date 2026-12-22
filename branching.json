@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "scene": 1,
+    "role": "Operator",
+    "voice": "Zira",
+    "text": "Do you see the light?",
+    "file": "call.wav"
+  },
+  {
+    "id": 2,
+    "scene": 1,
+    "role": "Pilot",
+    "voice": "Zira",
+    "text": "Yes, I see it.",
+    "file": "yes.wav",
+    "group": "reply",
+    "choice": 1
+  },
+  {
+    "id": 3,
+    "scene": 1,
+    "role": "Pilot",
+    "voice": "Zira",
+    "text": "No, the fog is too thick.",
+    "file": "no.wav",
+    "group": "reply",
+    "choice": 2
+  }
+]

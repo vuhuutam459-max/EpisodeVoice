@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "scene": 1,
+    "role": "Диспетчер",
+    "voice": "Irina",
+    "text": "Маяк на связи. Передайте координаты.",
+    "pause_ms": 550
+  },
+  {
+    "id": 2,
+    "scene": 1,
+    "role": "Pilot",
+    "voice": "Zira",
+    "text": "I can see the lighthouse. Coming home.",
+    "pause_ms": 800
+  },
+  {
+    "id": 3,
+    "scene": 2,
+    "role": "Диспетчер",
+    "voice": "Irina",
+    "text": "Вижу вас. Добро пожаловать домой.",
+    "rate": -1
+  }
+]

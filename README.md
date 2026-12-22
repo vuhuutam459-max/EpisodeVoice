@@ -5,6 +5,12 @@
 
 Write a scene, assign a voice to each character, and export time-aligned WAVs for your editor. Use system voices for a quick rehearsal, then replace the dialogue with recorded takes or render with your local Qwen3-TTS or Fish Audio setup.
 
+**[Watch The Lighthouse · 0:30](https://github.com/vuhuutam459-max/EpisodeVoice/releases/download/v0.3.0-alpha/EpisodeVoice-Demo.mp4)**  ·  **[Windows setup & walkthrough · 1:37](https://github.com/vuhuutam459-max/EpisodeVoice/releases/download/v0.3.0-alpha/EpisodeVoice-Guide.mp4)**
+
+Both MP4s include English and Russian subtitle tracks. The voices are synthetic. For separate SRT files, see the [release assets](https://github.com/vuhuutam459-max/EpisodeVoice/releases/tag/v0.3.0-alpha).
+
+> **Use at your own risk.** EpisodeVoice is provided as is, without warranty under the [MIT License](LICENSE). You are responsible for the material you use and what you create and share. Obtain permission for voices, recordings and scripts. Check model licenses before publishing or selling your work. Do not impersonate others or mislead listeners.
+
 ## A note from EpisodeVoice
 
 How would Grace reply if Jack whispered instead of shouting? When I try a different take, I want to hear the whole conversation. With the WAV workflow, I can swap one recording, rebuild the scene and listen back. Each character gets a separate track that starts at the same point in the edit.

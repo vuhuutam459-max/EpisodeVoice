@@ -9,6 +9,8 @@ Write a scene, assign a voice to each character, and export time-aligned WAVs fo
 
 How would Grace reply if Jack whispered instead of shouting? When I try a different take, I want to hear the whole conversation. With the WAV workflow, I can swap one recording, rebuild the scene and listen back. Each character gets a separate track that starts at the same point in the edit.
 
+> ⭐ If EpisodeVoice helped you bring a scene to life, please **star this repository** and [share it](https://github.com/vuhuutam459-max/EpisodeVoice) with a voice actor, game developer or audio drama creator who could use it.
+
 ## Render your first scene
 
 With Python and Tk installed, run **Start.cmd** or **python studio.py** from the extracted folder. Run **Install.cmd** once to add WAV drag and drop in a local virtual environment. This downloads tkinterdnd2 from PyPI. The file picker works without it. No model weights are downloaded.
